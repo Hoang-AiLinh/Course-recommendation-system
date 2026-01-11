@@ -153,17 +153,6 @@ tqdm
 flask
 requests
 ```
-
-## 💡 Future Improvements
-
-- [ ] Add content-based filtering using course descriptions
-- [ ] Implement hybrid recommendation system
-- [ ] Add user authentication
-- [ ] Include course ratings and reviews in recommendations
-- [ ] Deploy to cloud platform (Heroku, AWS, etc.)
-- [ ] Add A/B testing framework
-- [ ] Implement real-time model updates
-
 ## 🤝 Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
